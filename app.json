@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Gu\u00eda Tur\u00edstica Ecuador",
+    "slug": "guia-turistica-ecuador",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": { "resizeMode": "contain", "backgroundColor": "#F7FAF7" },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#F7FAF7" }, "edgeToEdgeEnabled": true }
+  }
+}

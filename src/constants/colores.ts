@@ -1,0 +1,1 @@
+export const colores = { verde: '#147D55', verdeOscuro: '#0D5C3D', amarillo: '#F6C445', azul: '#2457A6', fondo: '#F5F8F5', blanco: '#FFFFFF', texto: '#18332A', secundario: '#62746B', borde: '#DCE7DF', error: '#B42318' };
